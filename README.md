@@ -1,13 +1,13 @@
-# Hi there, I'm Muhammad Ismail 👋
+# Hi there, I'm Muhammad Ibrahim 👋
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/muhammad-ismail-899b7637b">
+  <a href="https://www.linkedin.com/https://in/ibrahim-aftab-b47879387/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:shaheensdevelopers@gmail.com">
+  <a href="mailto:ibrahimfazil511@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://wa.me/923312283462">
+  <a href="https://wa.me/923342850819">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
@@ -70,13 +70,13 @@
 ### 📫 Connect With Me
 
 <p align="left">
-  <a href="mailto:shaheensdevelopers@gmail.com" target="_blank">
+  <a href="mailto:ibrahimfazil511@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-shaheensdevelopers%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://wa.me/923312283462" target="_blank">
+  <a href="https://wa.me/923342850819" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-%2B92%20331%202283462-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="https://www.linkedin.com/in/muhammad-ismail-899b7637b" target="_blank">
+  <a href="https://www.linkedin.com/in/ibrahim-aftab-b47879387/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Ismail-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
