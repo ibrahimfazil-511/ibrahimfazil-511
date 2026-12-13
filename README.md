@@ -8,5 +8,5 @@
   </a>
 <p align="center">
   <a href="https://www.linkedin.com/in/ibrahim-aftab-b47879387/">
-    <img src="https://img.shields.io/badge/GitHub-ibrahimfazil--511-08161d?style=for-the-badge&logo=github&logoColor=38e8ff" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-Ibrahim Aftab-08161d?style=for-the-badge&logo=github&logoColor=38e8ff" alt="Linkedin Profile" />
   </a>
