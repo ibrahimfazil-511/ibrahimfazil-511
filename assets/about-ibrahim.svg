@@ -77,7 +77,14 @@
       <g clip-path="url(#photoClip)">
         <rect x="94" y="136" width="272" height="250" fill="#081a22" />
 
-        
+        <image
+          href="./ExpoImage.jpeg"
+          x="94"
+          y="136"
+          width="272"
+          height="250"
+          preserveAspectRatio="xMidYMid slice"
+        />
         
 
         <rect x="172" y="348" width="116" height="24" rx="12" fill="#040b0e" fill-opacity="0.85" stroke="#38e8ff" stroke-opacity="0.4" />
