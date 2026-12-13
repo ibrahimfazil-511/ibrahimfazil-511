@@ -76,15 +76,14 @@
 
       <g clip-path="url(#photoClip)">
         <rect x="94" y="136" width="272" height="250" fill="#081a22" />
-       <image
-  href="data:image/jpeg;base64,PASTE_YOUR_BASE64_STRING_HERE"
-  x="94"
-  y="136"
-  width="272"
-  height="250"
-  preserveAspectRatio="xMidYMid slice"
-/>
-
+    <image
+          href="data:image/jpeg;base64,PASTE_BASE64_HERE"
+          x="94"
+          y="136"
+          width="272"
+          height="250"
+          preserveAspectRatio="xMidYMid slice"
+        />
         <rect x="172" y="348" width="116" height="24" rx="12" fill="#040b0e" fill-opacity="0.85" stroke="#38e8ff" stroke-opacity="0.4" />
         <text x="230" y="364" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;,Consolas,monospace" font-size="11" font-weight="700" fill="#38e8ff">&lt;MeetTheDev/&gt;</text>
       </g>
